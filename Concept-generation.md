@@ -13,3 +13,15 @@
 | 9 | Bot should operate in indoor sites | Ensure low-noise motor system |
 | 10 | Bot should be stable while painting | Design rigid base support structure |
 
+# Activity 2 – Team 6
+
+| No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
+|------|-------------|---------|---------|---------|---------|
+| 1 | Surface Detection | Ultrasonic Sensor | LiDAR Sensor | IR Sensor | Vision Camera |
+| 2 | Robot Locomotion | Wheel Drive | Tracked Drive | Rail-Guided System | Wall-Climbing Suction Wheels |
+| 3 | Vertical Movement | Lead Screw | Scissor Lift | Rack & Pinion | Cable Pulley System |
+| 4 | Paint Dispensing | Spray Nozzle | Brush System | Airless Spray Gun | Roller Mechanism |
+| 5 | Paint Supply System | Paint Tank | Pump-Fed Tank | Cartridge System | Pressurized Paint Container |
+| 6 | Path Planning & Control | Microcontroller (Arduino) | PLC Control | Embedded System | AI-Based Controller |
+| 7 | Process Monitoring | LCD Display | LED Indicators | Mobile App Interface | Buzzer Alert |
+
