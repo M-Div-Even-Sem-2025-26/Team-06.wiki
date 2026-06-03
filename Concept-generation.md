@@ -25,3 +25,7 @@
 | 6 | Path Planning & Control | Microcontroller (Arduino) | PLC Control | Embedded System | AI-Based Controller |
 | 7 | Process Monitoring | LCD Display | LED Indicators | Mobile App Interface | Buzzer Alert |
 
+<img width="810" height="1066" alt="WhatsApp Image 2026-06-03 at 9 00 30 PM (1)" src="https://github.com/user-attachments/assets/f38d87c1-90aa-4763-8827-10b651dbe073" />
+<img width="846" height="1133" alt="WhatsApp Image 2026-06-03 at 9 00 30 PM" src="https://github.com/user-attachments/assets/cdb30e1e-4acc-4ed7-b689-1b24f66c467f" />
+
+
